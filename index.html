@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroConnect - Farmer Platform</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family: Arial, sans-serif;
+            background:#f4f7f2;
+            color:#333;
+        }
+
+        /* Navbar */
+        nav{
+            background:#2e7d32;
+            padding:15px 30px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        nav h1{
+            color:white;
+        }
+
+        nav ul{
+            list-style:none;
+            display:flex;
+            gap:20px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            text-decoration:underline;
+        }
+
+        /* Hero Section */
+        .hero{
+            text-align:center;
+            padding:80px 20px;
+            background:linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+                       url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1400&q=80');
+            background-size:cover;
+            background-position:center;
+            color:white;
+        }
+
+        .hero h2{
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero p{
+            font-size:20px;
+            margin-bottom:25px;
+        }
+
+        .btn{
+            background:#ff9800;
+            color:white;
+            padding:12px 25px;
+            border:none;
+            border-radius:8px;
+            font-size:16px;
+            cursor:pointer;
+            text-decoration:none;
+        }
+
+        .btn:hover{
+            background:#e68900;
+        }
+
+        /* Features */
+        .features{
+            padding:50px 20px;
+        }
+
+        .features h2{
+            text-align:center;
+            margin-bottom:40px;
+            color:#2e7d32;
+        }
+
+        .feature-boxes{
+            display:grid;
+            grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+            gap:25px;
+            max-width:1100px;
+            margin:auto;
+        }
+
+        .box{
+            background:white;
+            padding:25px;
+            border-radius:12px;
+            text-align:center;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+            transition:transform 0.3s;
+        }
+
+        .box:hover{
+            transform:translateY(-5px);
+        }
+
+        .box h3{
+            color:#2e7d32;
+            margin-bottom:10px;
+        }
+
+        /* Registration Form */
+        .register{
+            padding:60px 20px;
+            background:#e8f5e9;
+        }
+
+        .form-container{
+            max-width:500px;
+            margin:auto;
+            background:white;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .form-container h2{
+            text-align:center;
+            margin-bottom:25px;
+            color:#2e7d32;
+        }
+
+        .form-group{
+            margin-bottom:18px;
+        }
+
+        .form-group label{
+            display:block;
+            margin-bottom:6px;
+            font-weight:bold;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea{
+            width:100%;
+            padding:12px;
+            border:1px solid #ccc;
+            border-radius:8px;
+            font-size:15px;
+        }
+
+        .form-group textarea{
+            resize:vertical;
+            min-height:80px;
+        }
+
+        .submit-btn{
+            width:100%;
+            background:#2e7d32;
+            color:white;
+            padding:14px;
+            border:none;
+            border-radius:8px;
+            font-size:16px;
+            cursor:pointer;
+        }
+
+        .submit-btn:hover{
+            background:#1b5e20;
+        }
+
+        /* Footer */
+        footer{
+            background:#1b5e20;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        @media(max-width:768px){
+            nav{
+                flex-direction:column;
+                gap:15px;
+            }
+
+            .hero h2{
+                font-size:32px;
+            }
+
+            .hero p{
+                font-size:18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h1>🌾 AgroConnect</h1>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#register">Register</a></li>
+            <li><a href="#">Login</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Connecting Farmers, Labourers & Machines</h2>
+
+        <p>Find workers quickly, rent farm machines easily, and manage your farming operations from one platform.</p>
+
+        <a href="#register" class="btn">Get Started</a>
+    </section>
+
+    <!-- Features -->
+    <section class="features" id="features">
+        <h2>Our Services</h2>
+
+        <div class="feature-boxes">
+
+            <div class="box">
+                <h3>👨‍🌾 Farmer Jobs</h3>
+                <p>Post farming jobs and hire workers instantly from nearby villages.</p>
+            </div>
+
+            <div class="box">
+                <h3>👷 Labour Search</h3>
+                <p>Find available labourers with their skills, wages, and contact details.</p>
+            </div>
+
+            <div class="box">
+                <h3>🚜 Machine Booking</h3>
+                <p>Book tractors, harvesters, rotavators, and other farm equipment online.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section class="register" id="register">
+
+        <div class="form-container">
+
+            <h2>Farmer Registration</h2>
+
+            <form>
+
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Mobile Number</label>
+                    <input type="tel" placeholder="10-digit mobile number" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="example@gmail.com">
+                </div>
+
+                <div class="form-group">
+                    <label>Village</label>
+                    <input type="text" placeholder="Village name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>District</label>
+                    <input type="text" placeholder="District name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Crop Type</label>
+                    <select required>
+                        <option value="">Select Crop</option>
+                        <option>Paddy</option>
+                        <option>Cotton</option>
+                        <option>Chilli</option>
+                        <option>Vegetables</option>
+                        <option>Maize</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Land Size (Acres)</label>
+                    <input type="number" placeholder="Example: 5">
+                </div>
+
+                <div class="form-group">
+                    <label>Additional Details</label>
+                    <textarea placeholder="Tell us about your farm or labour requirements"></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Register Farmer</button>
+
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 AgroConnect | Empowering Indian Farmers 🌾</p>
+    </footer>
+
+</body>
+</html>
